@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>V-Phone | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class = "Navbar">
+      <div class = "Logo">
+        <h1>V-Phone</h1>
+      </div>
+      <nav>
+        <a href="Home.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="promotion.html">Promotions</a>
+        <a href="about.html">About Us</a>
+        <a href="register.html">Register</a>
+      </nav> 
+    </div>
+  </header>
+
+  <main>
+    <section class="slider">
+      <div class="slider-container" id="slider">
+        <img src="Asset/Img/slider1.png" alt="Slide 1" class="slide" />
+        <img src="Asset/Img/slider2.jpg" alt="Slide 2" class="slide" />
+        <img src="Asset/Img/slider3.png" alt="Slide 3" class="slide" />
+      </div>
+      <div class="slider-nav">
+        <button onclick="prevSlide()">❮</button>
+        <button onclick="nextSlide()">❯</button>
+      </div>
+    </section>
+    
+    <section class="recommendations">
+      <h2>Best Seller</h2>
+      <div class="product-grid">
+        <!-- Card product -->
+        <div class="product-card">
+          <img src="Asset/Img/phone5.png" alt="Phone 1" />
+          <h3>V-Phone X1 Lite</h3>
+          <p>$499</p>
+          <button class="buy-button">Buy</button>
+        </div>
+        <div class="product-card">
+          <img src="Asset/Img/phone2.png" alt="Phone 2" />
+          <h3>V-Phone X2 Pro</h3>
+          <p>$899</p>
+          <button class="buy-button">Buy</button>
+        </div>
+        <div class="product-card">
+          <img src="Asset/Img/phone3.png" alt="Phone 3" />
+          <h3>V-Phone X2 Pro Max</h3>
+          <p>$999</p>
+          <button class="buy-button">Buy</button>
+        </div>
+        <div class="product-card">
+          <img src="Asset/Img/phone4.png" alt="Phone 4" />
+          <h3>V-Phone X1 Pro</h3>
+          <p>$599</p>
+          <button class="buy-button">Buy</button>
+        </div>
+        <!-- Repeat as needed -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>About Us</h3>
+      <p>VPhone provides high-quality products and services to fulfill your digital communication needs.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="/Home.html">Home</a></li>
+        <li><a href="/products.html">Products</a></li>
+        <li><a href="/promotion.html">Promotions</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p>Phone: +62 812-3456-7890</p>
+      <p>Email: support@vphone.id</p>
+      <p>Address: Jl. Teknologi No.123, Jakarta</p>
+      <p>Instagram: <a href="https://instagram.com/vphone.id" target="_blank">@vphone.id</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 VPhone. All rights reserved.</p>
+  </div>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>

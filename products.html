@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>V-Phone | Products</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class = "Navbar">
+      <div class = "Logo">
+        <h1>V-Phone</h1>
+      </div>
+      <nav>
+        <a href="Home.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="promotion.html">Promotions</a>
+        <a href="about.html">About Us</a>
+        <a href="register.html">Register</a>
+      </nav> 
+    </div>
+  </header>
+
+  <main>
+    <h2 class="Judul2">Our Products</h2>
+    <div class="filter-container">
+      <label>Filter: </label>
+      <select onchange="filterProducts(this.value)">
+        <option value="all">All</option>
+        <option value="gaming">Gaming</option>
+        <option value="camera">Camera</option>
+        <option value="budget">Budget</option>
+      </select>
+    </div>
+    <div class="products-grid" id="product-list">
+      <div class="products-card" data-category="gaming">
+        <img src="Asset/Img/gaming1.jpg" alt="Gaming Phone" />
+        <h3>V-Phone G1</h3>
+        <p>$599</p>
+        <button class="buy-button">Buy</button>
+      </div>
+      <div class="products-card" data-category="gaming">
+        <img src="Asset/Img/gaming2.jpg" alt="Gaming Phone" />
+        <h3>V-Phone G1 Pro Edition</h3>
+        <p>$799</p>
+        <button class="buy-button">Buy</button>
+      </div>
+      <div class="products-card" data-category="gaming">
+        <img src="Asset/Img/gaming3.jpg" alt="Gaming Phone" />
+        <h3>V-Phone G2</h3>
+        <p>$699</p>
+        <button class="buy-button">Buy</button>
+      </div>
+      <div class="products-card" data-category="gaming">
+        <img src="Asset/Img/gaming4.jpg" alt="Gaming Phone" />
+        <h3>V-Phone G2 Pro Edition</h3>
+        <p>$899</p>
+        <button class="buy-button">Buy</button>
+      </div>
+
+      <div class="products-card" data-category="camera">
+        <img src="Asset/Img/camera1.jpg" alt="Camera Phone" />
+        <h3>V-Phone C1 </h3>
+        <p>$549</p>
+        <button class="buy-button">Buy</button>
+      </div>
+      <div class="products-card" data-category="camera">
+        <img src="Asset/Img/camera2.jpg" alt="Camera Phone" />
+        <h3>V-Phone C1 Ultra</h3>
+        <p>$749</p>
+        <button class="buy-button">Buy</button>
+      </div>
+      <div class="products-card" data-category="camera">
+        <img src="Asset/Img/camera3.jpg" alt="Camera Phone" />
+        <h3>V-Phone C2 </h3>
+        <p>$549</p>
+        <button class="buy-button">Buy</button>
+      </div>
+      <div class="products-card" data-category="camera">
+        <img src="Asset/Img/camera4.jpg" alt="Camera Phone" />
+        <h3>V-Phone C2 Plus</h3>
+        <p>$849</p>
+        <button class="buy-button">Buy</button>
+      </div>
+
+      <div class="products-card" data-category="budget">
+        <img src="Asset/Img/Budget1.jpg" alt="Budget Phone" />
+        <h3>V-Phone B1 Mini</h3>
+        <p>$299</p>
+        <button class="buy-button">Buy</button>
+      </div>
+      <div class="products-card" data-category="budget">
+        <img src="Asset/Img/Budget2.jpg" alt="Budget Phone" />
+        <h3>V-Phone B1 Lite</h3>
+        <p>$399</p>
+        <button class="buy-button">Buy</button>
+      </div>
+      <div class="products-card" data-category="budget">
+        <img src="Asset/Img/Budget3.jpg" alt="Budget Phone" />
+        <h3>V-Phone B2 Mini</h3>
+        <p>$349</p>
+        <button class="buy-button">Buy</button>
+      </div>
+      <div class="products-card" data-category="budget">
+        <img src="Asset/Img/Budget4.jpg" alt="Budget Phone" />
+        <h3>V-Phone B2 Lite</h3>
+        <p>$449</p>
+        <button class="buy-button">Buy</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>About Us</h3>
+      <p>VPhone provides high-quality products and services to fulfill your digital communication needs.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="/Home.html">Home</a></li>
+        <li><a href="/products.html">Products</a></li>
+        <li><a href="/promotion.html">Promotions</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p>Phone: +62 812-3456-7890</p>
+      <p>Email: support@vphone.id</p>
+      <p>Address: Jl. Teknologi No.123, Jakarta</p>
+      <p>Instagram: <a href="https://instagram.com/vphone.id" target="_blank">@vphone.id</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 VPhone. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script>
+    function filterProducts(category) {
+      const products = document.querySelectorAll('.products-card');
+      products.forEach(p => {
+        if (category === 'all' || p.dataset.category === category) {
+          p.style.display = 'block';
+        } else {
+          p.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

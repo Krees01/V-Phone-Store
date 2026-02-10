@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>V-Phone | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class = "Navbar">
+      <div class = "Logo">
+        <h1>V-Phone</h1>
+      </div>
+      <nav>
+        <a href="Home.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="promotion.html">Promotions</a>
+        <a href="about.html">About Us</a>
+        <a href="register.html">Register</a>
+      </nav> 
+    </div>
+  </header>
+
+    <main>
+      <h1 class="REGISTERTITLE">REGISTER</h1>
+      <form class= "register2" onsubmit="return validateRegisterForm()">
+        <label>Name:</label>
+        <input type="text" id="name" required />
+
+        <label class="GenderButton">Gender:</label>
+          <select id="gender" required>
+          <option value="">Select</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+
+        <label>Email:</label>
+        <input type="text" id="email" required />
+
+        <label>Password:</label>
+        <input type="password" id="password" required />
+
+        <label>Confirm Password:</label>
+        <input type="password" id="confirm" required />
+
+        <button class="SubmitButton"type="submit">Register</button>
+      </form>
+      
+      <script src="script.js"></script>
+    </main>
+
+    <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>About Us</h3>
+      <p>VPhone provides high-quality products and services to fulfill your digital communication needs.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="/Home.html">Home</a></li>
+        <li><a href="/products.html">Products</a></li>
+        <li><a href="/promotion.html">Promotions</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p>Phone: +62 812-3456-7890</p>
+      <p>Email: support@vphone.id</p>
+      <p>Address: Jl. Teknologi No.123, Jakarta</p>
+      <p>Instagram: <a href="https://instagram.com/vphone.id" target="_blank">@vphone.id</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 VPhone. All rights reserved.</p>
+  </div>
+</footer>
+  </body>
+</html>
+
